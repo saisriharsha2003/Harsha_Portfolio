@@ -1,146 +1,132 @@
+
 import empower_recruit from "../../images/empwer-recruit.png";
-import todo from "../../images/todolist.jpg";
 import foodbot from "../../images/whatsappbot.webp";
-import portfolio from "../../images/portfolio.webp";
-import netflix from "../../images/netflix.png";
 import virtual_assistant from "../../images/virtual_assistant.webp";
-import notenexus from "../../images/note_nexus.jpg"
-import smartbill from "../../images/smartbill.jpg"
+import notenexus from "../../images/note_nexus.jpg";
+import smartbill from "../../images/smartbill.jpg";
+import splitmate from "../../images/splitmate.png";
 
 export const projects = [
-    {
-      id: 0,
-      title: "TalenTrail",
-      description:
-      "TalenTrail is a comprehensive recruitment platform built using the MERN stack, designed to streamline the hiring process for colleges, students, and recruiters. Recruiters can post jobs with job parsing for automated field entry, choose between global or college-specific postings, and utilize a job compatibility score to rank applicants. They can accept or reject applications, with status updates sent via email. Students can apply for jobs using resume parsing for seamless form filling, check their compatibility scores for job descriptions, and track their application statuses. Colleges can manage placement activities, approve drives, track placement statistics, handle student data, and coordinate with recruiters to optimize placement outcomes. Empower Recruit enhances efficiency, transparency, and engagement in the hiring process.",
-      image: empower_recruit,
-      tags: [
-        "React Js",
-        "TailwindCSS",
-        "Node Js",
-        "Express Js",
-        "JavaScirpt",
-        "Twilio API",
-        "MongoDB",
-        "NLP",
-        "Python",
-        "Machine Learning",
-        "OpenAI"
-      ],
-      category: "web app",
-      github: "https://github.com/saisriharsha2003/TalenTrail.git",
-      webapp: "https://talentrail-jade.vercel.app/",
-    },
-    {
-      id: 1,
-      title: "VoiceOps Assistant",
-      description:
-        "Created VoiceOps Assistant, a Python-based virtual assistant with advanced voice recognition for user authentication, reducing unauthorized access risk. Achieved high speech recognition accuracy using Google's text-to-speech API, Selenium, and Beautifulsoup for web scraping, and implemented automated web browsing through voice commands. Orchestrated functionalities including sending WhatsApp messages and playing YouTube videos with voice commands, significantly reducing task completion time. Introduced NLP and Machine Learning algorithms to enhance speech-to-text functionality and provide precise language translation.",
-      image: virtual_assistant,
-      tags: [
-        "Python",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Speech Recognition",
-        "NLP",
-        "Selenium",
-        "Voice Recognition",
-        
-      ],
-      category: "machine learning",
-      github: "https://github.com/saisriharsha2003/VoiceOpsAssistant.git",
-      
-    },
-    {
-      id: 2,
-      title: "FoodChat",
-      description:
-      "FoodChat is an innovative chatbot-based food ordering system that allows users to place orders directly through WhatsApp without the need for a separate application. It provides an interactive menu, enabling customers to browse available dishes and order seamlessly from any restaurant associated with the chatbot. One of its key features is direct communication with restaurants, eliminating the need for middlemen and ensuring a more efficient ordering experience. Users can inquire about food options, pricing, and availability, making the process more personalized and convenient. The chatbot streamlines food ordering by integrating with multiple restaurants, enhancing accessibility and user experience.",
-      image: foodbot,
-      tags: ["Python", "Flask", "Django", "MongoDB", "Twilio"],
-      category: "chat bot",
-      github: "https://github.com/saisriharsha2003/FoodChat.git",
-    },
-    {
-      id: 3,
-      title: "Responsive ReactJS Portfolio",
-      description:
-        "Created a responsive portfolio website using ReactJS, showcasing skills, projects, and achievements in a visually appealing and user-friendly manner. The portfolio features a modern design with smooth animations and transitions, providing an engaging user experience across desktop, tablet, and mobile devices. Implemented features include a dynamic project gallery, interactive skill charts, and a contact form for inquiries. The responsive ReactJS portfolio demonstrates a strong proficiency in front-end development and design principles.",
-      image: portfolio,
-      tags: ["HTML", "CSS", "JavaScript", "ReactJS", "TailwindCSS"],
-      category: "web app",
-      github: "https://github.com/saisriharsha2003/Harsha_Portfolio",
-      webapp: "https://saisriharsha-portfolio.netlify.app/",
-    },
-    {
-      id: 4,
-      title: "SmartBill",
-      description:
-      "SmartBill is a powerful and efficient power bill management application. It streamlines the billing process and enhances communication between consumers and administrators. The application features two user roles: Admin and Consumer. Admins can add bills to a specific meter number, view and manage all registered customers, and resolve complaints raised by consumers. Consumers can pay their electricity bills, register multiple users under the same meter number, raise complaints, and track their status. Additionally, consumers can view their billing history and complaint records, ensuring transparency and ease of access. SmartBill simplifies power bill management by providing an organized and user-friendly platform for both administrators and consumers.",
-      image: smartbill,
-      tags: [
-        "JSP",
-        "Servlets",
-        "JDBC",
-        "Maven",
-        "Java",
-        "Apache Tomcat",
-        "MYSQL"
-      ],
-      category: "java web app",
-      github: "https://github.com/saisriharsha2003/SmartBillWeb_Maven",
-    },
-    {
-      id: 5,
-      title: "NoteNexus",
-      description:
-        "NoteNexus is a cloud-based collaborative note-taking app designed to enable seamless real-time collaboration between users. Whether for study groups, team projects, or group brainstorming sessions, NoteNexus makes it easy to collaboratively create, edit, and organize notes. The app offers a streamlined, user-friendly interface that promotes efficient teamwork and knowledge sharing, allowing users to contribute to and modify shared notes without any hassle.",
-      image: notenexus,
-      tags: [
-        "React Js",
-        "TailwindCSS",
-        "Node Js",
-        "Express Js",
-        "JavaScirpt",
-        "MongoDB"
-      ],
-      category: "web app",
-      github: "https://github.com/saisriharsha2003/note-nexus",
-      webapp: "https://note-nexus-beige.vercel.app/",
-    },
-    
-    {
-      id: 6,
-      title: "Todovibe",
-      description:
-        "Designed and developed a dynamic to-do list application, offering users a digital task management solution with enhanced features for organization and productivity. The application allows users to create, update, and manage tasks, prioritize them based on importance and deadlines, and categorize tasks into projects for efficient management. Implemented features include task reminders, notifications, and collaboration tools, enabling users to stay organized and on track with their tasks. The dynamic to-do list application provides a user-friendly interface and seamless integration with other productivity tools for a comprehensive task management experience.",
-      image: todo,
-      tags: [
-        "React",
-        "Vite",
-        "Tailwind CSS",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "JWT",
-        "Git",
-        "GitHub Actions",
-        "GitHub Pages",
-      ],
-      category: "web app",
-      github: "https://github.com/saisriharsha2003/To_Do_List",
-      webapp: "https://todovibe-wheat.vercel.app/",
-    },
-    {
-      id: 7,
-      title: "Netflix Landing Page",
-      description:
-        "Developed a landing page concept for Netflix, focusing on user engagement and content discovery. The landing page design emphasized intuitive navigation, personalized content recommendations, and a visually appealing layout to captivate users. Integrated features included a responsive design for seamless viewing across devices, interactive elements for enhanced user interaction, and optimized performance for fast loading times. The Netflix landing page concept aimed to enhance the user experience and drive engagement with the platform's content.",
-      image: netflix,
-      tags: ["HTML", "CSS", "JavaScript"],
-      category: "web app",
-      github: "https://github.com/saisriharsha2003/Harsha_Netflix_landing_page",
-      webapp: "https://saisriharsha2003.github.io/Harsha_Netflix_landing_page/"
-    },
-    
-  ];
+  {
+    id: 0,
+    title: "TalenTrail",
+    description:
+      "TalenTrail is a full-stack recruitment and placement management platform designed to connect students, recruiters, and colleges through centralized hiring workflows. Built using the MERN stack and Flask, the platform integrates OpenAI APIs for intelligent resume parsing, job description analysis, and student-job compatibility scoring based on skills, experience, and job requirements. It features JWT-based authentication, role-specific dashboards, college-approved job postings, application tracking, and status notifications, providing a unified platform for managing campus recruitment activities.",
+    image: empower_recruit,
+    tags: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Python",
+      "Flask",
+      "OpenAI APIs",
+      "REST APIs",
+      "JWT",
+    ],
+    category: "web app",
+    github: "https://github.com/saisriharsha2003/TalenTrail.git",
+    webapp: "https://talentrail-jade.vercel.app/",
+  },
+  {
+    id: 1,
+    title: "SplitMate",
+    description:
+      "SplitMate is a full-stack financial management platform designed to simplify personal expense tracking, financial account management, and collaborative group expense sharing. Built using the MERN stack, the application supports equal, percentage, and custom expense splitting, debt calculations, settlements, account transfers, and transaction history. It incorporates integer-based monetary calculations to maintain precision during expense distribution and balance computation. MongoDB aggregation pipelines power financial dashboards, monthly spending analytics, and category-wise expense breakdowns. The application is containerized using Docker to maintain consistent development environments.",
+    image: splitmate,
+    tags: [
+      "React.js",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Docker",
+      "REST APIs",
+      "JWT",
+    ],
+    category: "web app",
+    github: "https://github.com/saisriharsha2003/SplitMate",
+    webapp: "https://split-mate-swart.vercel.app/",
+  },
+  {
+    id: 2,
+    title: "NoteNexus",
+    description:
+      "NoteNexus is a full-stack collaborative note management platform that enables users to create, organize, and share notes with public and private visibility controls. Built using the MERN stack, the application implements JWT-based authentication, ownership-based editing controls, profile management, and password recovery. It integrates Redis Pub/Sub with MongoDB persistence to support real-time notifications, offline notification retrieval, and unread status tracking. Change-aware collaboration workflows track note modifications, maintain collaborator information, and deliver targeted notifications to relevant users. The application uses Docker for containerized development.",
+    image: notenexus,
+    tags: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis",
+      "Redis Pub/Sub",
+      "Docker",
+      "REST APIs",
+      "JWT",
+    ],
+    category: "web app",
+    github: "https://github.com/saisriharsha2003/note-nexus",
+    webapp: "https://note-nexus-beige.vercel.app/",
+  },
+  {
+    id: 3,
+    title: "SmartBill",
+    description:
+      "SmartBill is a full-stack Java web application developed to streamline electricity billing and consumer management operations. Built using Java, JSP, Servlets, JDBC, and MySQL, the application provides role-based functionalities for administrators and consumers. Administrators can generate electricity bills, manage consumer records, and resolve complaints, while consumers can manage meter-linked accounts, pay bills, access billing history, and track complaint status. The project utilizes Maven for build automation and Apache Tomcat as the application server. Developed during the TCS Initial Learning Program (ILP), the project demonstrates Java-based application development, relational database integration, business logic implementation, and collaborative software engineering.",
+    image: smartbill,
+    tags: [
+      "Java",
+      "JSP",
+      "Servlets",
+      "JDBC",
+      "MySQL",
+      "Maven",
+      "Apache Tomcat",
+      "HTML",
+      "CSS",
+      "Git",
+    ],
+    category: "java web app",
+    github: "https://github.com/saisriharsha2003/SmartBillWeb_Maven",
+  },
+  {
+    id: 4,
+    title: "VoiceOps Assistant",
+    description:
+      "VoiceOps Assistant is a Python-based virtual assistant designed to automate everyday tasks through natural-language voice commands. The application integrates speech recognition, text-to-speech conversion, and intent classification to interpret user requests and execute corresponding operations. Its modular command-handling architecture supports automated web browsing, information retrieval, WhatsApp messaging, email operations, YouTube playback, file searching, language translation, screenshots, and system utilities. The project utilizes technologies such as Selenium, BeautifulSoup, and Google Text-to-Speech, demonstrating practical applications of Python automation, natural language processing, and third-party service integration.",
+    image: virtual_assistant,
+    tags: [
+      "Python",
+      "Natural Language Processing",
+      "Speech Recognition",
+      "Text-to-Speech",
+      "Intent Classification",
+      "Selenium",
+      "BeautifulSoup",
+      "Automation",
+    ],
+    category: "machine learning",
+    github: "https://github.com/saisriharsha2003/VoiceOpsAssistant.git",
+  },
+  {
+    id: 5,
+    title: "FoodChat",
+    description:
+      "FoodChat is a Python-based WhatsApp automation bot designed to simplify food ordering through conversational interactions. The application integrates the Twilio API to handle incoming WhatsApp messages and automate responses based on user requests. MongoDB is used to manage application data and support conversation workflows, enabling users to browse food menus, inquire about pricing and availability, and place food orders directly through WhatsApp without requiring a separate application. The project demonstrates backend development, messaging automation, third-party API integration, and conversational application design.",
+    image: foodbot,
+    tags: [
+      "Python",
+      "Flask",
+      "MongoDB",
+      "Twilio API",
+      "WhatsApp API",
+    ],
+    category: "chat bot",
+    github: "https://github.com/saisriharsha2003/FoodChat.git",
+  },
+];
